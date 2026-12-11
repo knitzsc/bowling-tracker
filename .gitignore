@@ -19,6 +19,8 @@
 
 # production
 /build
+/data/
+/bowling-deploy.tar.gz
 
 # misc
 .DS_Store
@@ -39,3 +41,23 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local tutorials and course presentation notes
+/Deploy_*.md
+/Demo_Instructions.txt
+/Final_Demo_Script.md
+/Database_Structure.txt
+
+# Alternative hosting files (the published app uses Turso + Vercel)
+/Dockerfile
+/.dockerignore
+/compose.yaml
+/compose.gcp.yaml
+
+# Local assistant files and unused starter artwork
+/CLAUDE.md
+/public/file.svg
+/public/globe.svg
+/public/next.svg
+/public/vercel.svg
+/public/window.svg

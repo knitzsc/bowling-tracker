@@ -1,0 +1,6 @@
+.env*
+data
+node_modules
+.next
+.git
+bowling-deploy.tar.gz
